@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Centals ESMSIC</title>
+  <link rel="stylesheet" href="/temp/style/index.css">
+</head>
+<body>
+<div class="sidebar">
+    <!-- Верхняя часть: Логотип и название -->
+    <div class="sidebar-header">
+        <img src="/isons/photo_5352778829061104713_y.svg" alt="Logo" class="logo-img">
+        <div class="logo-text">
+            <span class="title-main">Centals</span>
+            <span class="title-sub">ESMSIC</span>
+        </div>
+    </div>
+
+    <!-- Основное меню с иконками -->
+    <ul class="sidebar-menu">
+        <li><a href="index.html"><span class="icon">
+            <img src="/isons/home-1-svgrepo-com.svg">
+        </span> Главная</a></li>
+        <li><a href="input-sms.html"><span class="icon">
+            <img src="/isons/email-svgrepo-com.svg">
+        </span> Входящие <span class="badge"></span></a></li>
+        <li><a href="#" class="active"><span class="icon">
+            <img src="/isons/email-input.svg">
+        </span> Отправить сообщение</a></li>
+        <li><a href="error.html"><span class="icon">
+            <img src="/isons/contact.svg">
+        </span> Контакты</a></li>
+        <li><a href="error.html"><span class="icon">
+            <img src="/isons/time.svg">
+        </span> История отправок</a></li>
+        <li><a href="error.html"><span class="icon">
+            <img src="/isons/seurity.svg">
+        </span> Безопасность</a></li>
+        <li><a href="error.html"><span class="icon">
+            <img src="/isons/config.svg">
+        </span> Настройки</a></li>
+    </ul>
+
+    <div class="sidebar-divider"></div>
+
+    <ul class="sidebar-menu secondary-menu">
+        <li><a href="error.html"><span class="icon"><img src="/isons/circle.svg"></span> Помощь</a></li>
+        <li><a href="error.html"><span class="icon"><img src="/isons/proint.svg"></span> О программе</a></li>
+    </ul>
+
+    <div class="sidebar-footer">
+        <div class="user-profile">
+            <div class="avatar">АК</div>
+            <div class="user-info">
+                <div class="user-name">Алихан Куанышев</div>
+                <div class="user-id">CN-829104</div>
+                <div class="user-status">Аккаунт активен</div>
+            </div>
+        </div>
+        <button class="logout-btn">
+            <span class="icon"><img src="/isons/exit.svg"></span> Выйти
+        </button>
+    </div>
+</div>
+
+<main class="main-content">
+    <header class="top-bar">
+        <!-- Поисковик -->
+        <div class="search-box">
+            <img src="/isons/lumpa.svg">
+            <input type="text" placeholder="Поиск по ID, сообщениям, контактам..." class="search-input">
+        </div>
+
+        <!-- Правая часть: Уведомления, Баланс, Музыка -->
+        <div class="top-actions">
+            <button class="notif-btn" title="Уведомления">
+                <img src="/isons/bell.svg">
+                <span class="notif-badge">77</span>
+            </button>
+            <div class="balance-card">
+                <img src="/isons/bank-cart.svg">
+                <span class="balance-amount">1 250</span>
+                <span class="balance-currency">CN</span>
+            </div>
+            <div class="music-control">
+                <img src="/isons/msuic.svg">
+                <label class="switch" title="Фоновая музыка">
+                    <input type="checkbox" id="bg-music-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+     <div class="quick-sender-section">
+                <div class="section-header">
+                    <div class="section-title-group">
+                        <img src="/isons/mail-send.svg">
+                        <h2>Отправить сообщение</h2>
+                    </div>
+                    <span class="sender-status-indicator">Готов</span>
+                </div>
+
+                <div class="sender-form-card">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>Получатель (ID)</label>
+                            <input type="text" placeholder="CEM-XXX-XXX-X" class="dark-input" id="recipient-id">
+                        </div>
+                        <div class="input-group">
+                            <label>Тип CIPQR</label>
+                            <select class="dark-input" id="event-type">
+                                <option value="class-1">None</option>
+                                <option value="class-2">CNSMS-1</option>
+                                <option value="class-3">CNSMS-2</option>
+                                <option value="class-4">CNSMS-3</option>
+                                <option value="class-4">CNSMS-4</option>
+                                <option value="class-4">CNSMS-5</option>
+                                <option value="class-4">CNSMS-6</option>
+                                <option value="class-4">CNSMS-7</option>
+                                <option value="class-4">CNSMS-8</option>
+                                <option value="class-4">CNSMS-9</option>
+                                <option value="class-4">CNSMS-10</option>
+                                <option value="class-4">CNSMS-11</option>
+                                <option value="class-4">CNSMS-12</option>
+                                <option value="class-4">CNSMS-13</option>
+                                <option value="class-4">CNSMS-14</option>
+                                <option value="class-4">CNSMS-15</option>
+                                <option value="class-4">CNSMS-16</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group full-width">
+                        <label>Текст сообщения</label>
+                        <textarea placeholder="Введите текст сообщения или параметры уведомления..." class="dark-textarea" id="message-text"></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button class="send-action-btn" id="send-notification-btn">
+                            <img src="/isons/mail-send.svg">
+                            <span>Отправить в систему</span>
+                        </button>
+                    </div>
+                </div>
+   
+<script src="/temp/javascript/index.js"></script>
+</body>
+</html>

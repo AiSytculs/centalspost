@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Centals ESMSIC</title>
+  <link rel="stylesheet" href="/temp/style/index.css">
+</head>
+<body>
+<div class="sidebar">
+    <!-- Верхняя часть: Логотип и название -->
+    <div class="sidebar-header">
+        <img src="/isons/photo_5352778829061104713_y.svg" alt="Logo" class="logo-img">
+        <div class="logo-text">
+            <span class="title-main">Centals</span>
+            <span class="title-sub">ESMSIC</span>
+        </div>
+    </div>
+
+    <!-- Основное меню с иконками -->
+    <ul class="sidebar-menu">
+        <li><a href="index.html"><span class="icon">
+            <img src="/isons/home-1-svgrepo-com.svg">
+        </span> Главная</a></li>
+        <li><a href="#" class="active"><span class="icon">
+            <img src="/isons/email-svgrepo-com.svg">
+        </span> Входящие <span class="badge"></span></a></li>
+        <li><a href="output-sms.html"><span class="icon">
+            <img src="/isons/email-input.svg">
+        </span> Отправить сообщение</a></li>
+        <li><a href="error.html"><span class="icon">
+            <img src="/isons/contact.svg">
+        </span> Контакты</a></li>
+        <li><a href="error.html"><span class="icon">
+            <img src="/isons/time.svg">
+        </span> История отправок</a></li>
+        <li><a href="error.html"><span class="icon">
+            <img src="/isons/seurity.svg">
+        </span> Безопасность</a></li>
+        <li><a href="error.html"><span class="icon">
+            <img src="/isons/config.svg">
+        </span> Настройки</a></li>
+    </ul>
+
+    <div class="sidebar-divider"></div>
+
+    <ul class="sidebar-menu secondary-menu">
+        <li><a href="error.html"><span class="icon"><img src="/isons/circle.svg"></span> Помощь</a></li>
+        <li><a href="error.html"><span class="icon"><img src="/isons/proint.svg"></span> О программе</a></li>
+    </ul>
+
+    <div class="sidebar-footer">
+        <div class="user-profile">
+            <div class="avatar">АК</div>
+            <div class="user-info">
+                <div class="user-name">Алихан Куанышев</div>
+                <div class="user-id">CN-829104</div>
+                <div class="user-status">Аккаунт активен</div>
+            </div>
+        </div>
+        <button class="logout-btn">
+            <span class="icon"><img src="/isons/exit.svg"></span> Выйти
+        </button>
+    </div>
+</div>
+
+<main class="main-content">
+    <header class="top-bar">
+        <!-- Поисковик -->
+        <div class="search-box">
+            <img src="/isons/lumpa.svg">
+            <input type="text" placeholder="Поиск по ID, сообщениям, контактам..." class="search-input">
+        </div>
+
+        <!-- Правая часть: Уведомления, Баланс, Музыка -->
+        <div class="top-actions">
+            <button class="notif-btn" title="Уведомления">
+                <img src="/isons/bell.svg">
+                <span class="notif-badge">77</span>
+            </button>
+            <div class="balance-card">
+                <img src="/isons/bank-cart.svg">
+                <span class="balance-amount">1 250</span>
+                <span class="balance-currency">CN</span>
+            </div>
+            <div class="music-control">
+                <img src="/isons/msuic.svg">
+                <label class="switch" title="Фоновая музыка">
+                    <input type="checkbox" id="bg-music-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <section class="recent-notifications">
+                <div class="section-header">
+                    <div class="section-title-group">
+                        <img src="/isons/bell-push.svg">
+                        <h2>Восходяший Уведомления</h2>
+                    </div>
+                </div>
+
+                <div class="notifications-list">
+                    <div class="notif-item unread">
+                        <div class="notif-icon msg-icon">
+                            <img src="/isons/email-svgrepo-com.svg">
+                        </div>
+                        <div class="notif-body">
+                            <div class="notif-top">
+                                <span class="notif-sender">Новое сообщение от <strong>CEM-412-890-3</strong></span>
+                                <span class="notif-time">2 мин назад</span>
+                            </div>
+                            <p class="notif-text">Привет! Проверь, пожалуйста, статус последнего перевода и подтверди получение.</p>
+                        </div>
+                        <span class="unread-dot" title="Не прочитано"></span>
+                    </div>
+
+                    <div class="notif-item">
+                        <div class="notif-icon finance-icon">
+                            <img src="/isons/bank-cart.svg">
+                        </div>
+                        <div class="notif-body">
+                            <div class="notif-top">
+                                <span class="notif-sender">Пополнение баланса: <strong>+500 CN</strong></span>
+                                <span class="notif-time">1 час назад</span>
+                            </div>
+                            <p class="notif-text">Внутренняя валюта успешно зачислена на ваш основной счёт.</p>
+                        </div>
+                    </div>
+
+                    <div class="notif-item">
+                        <div class="notif-icon system-icon">
+                            <img src="/isons/seurity.svg">
+                        </div>
+                        <div class="notif-body">
+                            <div class="notif-top">
+                                <span class="notif-sender">Система безопасности Centals</span>
+                                <span class="notif-time">Вчера, 19:40</span>
+                            </div>
+                            <p class="notif-text">Ваш аккаунт успешно прошёл верификацию. Статус изменён на «Активный».</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+<script src="/temp/javascript/index.js"></script>
+</body>
+</html>

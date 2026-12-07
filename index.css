@@ -1,0 +1,840 @@
+/* ==========================================================================
+   1. ПЕРЕМЕННЫЕ И БАЗОВЫЕ СТИЛИ (:root)
+   Здесь собраны основные цвета и настройки — меняй их здесь, чтобы 
+   мгновенно обновлять палитру всего сайта.
+   ========================================================================== */
+:root {
+    --bg-main: #080D18;
+    --bg-sidebar: #0B1220;
+    --bg-card: #0B1220;
+    --bg-card-inner: #080D18;
+    --border-color: #1f325d;
+    --border-hover: #00bfff;
+    --accent-blue: #007bff;
+    --accent-cyan: #00bfff;
+    --text-white: #ffffff;
+    --text-gray: #8c9cb6;
+    --text-dark-gray: #5c6f91;
+    --success-green: #28a745;
+    --danger-red: #ff4d4d;
+    --warning-yellow: #ffc107;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-main);
+    font-family: sans-serif;
+    color: var(--text-white);
+}
+
+/* ==========================================================================
+   2. БОКОВАЯ ПАНЕЛЬ (SIDEBAR)
+   ========================================================================== */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-sidebar);
+    width: 280px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    border-right: 1px solid var(--border-color);
+    padding: 20px 15px;
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+    padding-left: 10px;
+}
+
+.logo-img {
+    width: 40px;
+    height: 40px;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.title-main {
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--text-white);
+}
+
+.title-sub {
+    font-size: 14px;
+    color: var(--accent-cyan);
+    font-weight: bold;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.sidebar-menu li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    color: var(--text-gray);
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.sidebar-menu li a:hover {
+    background-color: #152238;
+    color: var(--text-white);
+}
+
+.sidebar-menu li a.active {
+    background-color: var(--accent-blue);
+    color: var(--text-white);
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.badge {
+    margin-left: auto;
+    background-color: var(--success-green);
+    color: white;
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 10px;
+    display: none;
+}
+
+.sidebar-divider {
+    height: 1px;
+    background-color: var(--border-color);
+    margin: 15px 0;
+}
+
+.secondary-menu {
+    margin-bottom: auto;
+}
+
+.sidebar-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border-color);
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #131b2e;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    background-color: var(--accent-blue);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.user-info {
+    font-size: 12px;
+}
+
+.user-name {
+    font-weight: bold;
+    color: var(--text-white);
+    font-size: 13px;
+}
+
+.user-id {
+    color: var(--text-gray);
+}
+
+.user-status {
+    color: var(--success-green);
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+.logout-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: none;
+    color: var(--danger-red);
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.logout-btn:hover {
+    background-color: rgba(255, 77, 77, 0.1);
+}
+
+
+/* ==========================================================================
+   3. ОСНОВНАЯ ОБЛАСТЬ И ШАПКА (TOP-BAR)
+   ========================================================================== */
+.main-content {
+    margin-left: 280px;
+    padding: 25px 35px;
+    box-sizing: border-box;
+    min-height: 100vh;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-sidebar);
+    border: 1px solid var(--border-color);
+    border-radius: 95px;
+    padding: 12px 16px;
+    width: 100%;
+    max-width: 700px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-box:focus-within {
+    border-color: var(--accent-cyan);
+    box-shadow: 0 0 10px rgba(0, 191, 255, 0.2);
+}
+
+.search-input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-white);
+    font-size: 14px;
+    width: 100%;
+}
+
+.search-input::placeholder {
+    color: var(--text-dark-gray);
+}
+
+.top-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.notif-btn {
+    position: relative;
+    background-color: var(--bg-sidebar);
+    border: 1px solid var(--border-color);
+    color: #c5d1e8;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.notif-btn:hover {
+    border-color: var(--accent-cyan);
+    color: var(--text-white);
+}
+
+.notif-badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background-color: var(--danger-red);
+    color: var(--text-white);
+    font-size: 11px;
+    font-weight: bold;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--bg-main);
+}
+
+.balance-card {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--bg-sidebar);
+    border: 1px solid var(--border-color);
+    padding: 0 16px;
+    height: 44px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.balance-amount {
+    color: var(--text-white);
+}
+
+.balance-currency {
+    color: var(--accent-cyan);
+    font-size: 12px;
+}
+
+.music-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--bg-sidebar);
+    border: 1px solid var(--border-color);
+    padding: 0 14px;
+    height: 44px;
+    border-radius: 12px;
+}
+
+/* Переключатель музыки (Switch) */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 42px;
+    height: 22px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--border-color);
+    transition: 0.3s;
+    border-radius: 22px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 3px;
+    bottom: 3px;
+    background-color: var(--text-gray);
+    transition: 0.3s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: var(--accent-blue);
+}
+
+input:checked + .slider:before {
+    transform: translateX(20px);
+    background-color: var(--text-white);
+}
+
+
+/* ==========================================================================
+   4. БАННЕР (НА ВСЮ ШИРИНУ)
+   ========================================================================== */
+.banner-wrapper {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    width: 100%;
+    margin-bottom: 24px;
+    border: 1px solid var(--border-color);
+}
+
+.banner-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 40px;
+    transform: translateY(-50%);
+    color: var(--text-white);
+    z-index: 2;
+}
+
+.banner-overlay-text h1 {
+    margin: 0 0 8px 0;
+    font-size: 26px;
+}
+
+.banner-overlay-text p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-gray);
+}
+
+
+/* ==========================================================================
+   5. ДВУХКОЛОНОЧНАЯ СЕТКА (DASHBOARD GRID)
+   ========================================================================== */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 380px; /* Левая часть тянется, правая колонка фиксированная */
+    gap: 24px;
+    align-items: start;
+}
+
+.left-column, .right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+
+/* ==========================================================================
+   6. КАРТОЧКИ ID И СТАТУСА
+   ========================================================================== */
+.info-row {
+    display: flex;
+    gap: 20px;
+}
+
+.info-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 18px 24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.info-card:hover {
+    border-color: var(--border-hover);
+    box-shadow: 0 4px 15px rgba(0, 191, 255, 0.1);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-label {
+    font-size: 13px;
+    color: var(--text-gray);
+}
+
+.copy-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-gray);
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s, background 0.2s;
+}
+
+.copy-btn:hover {
+    color: var(--accent-cyan);
+    background-color: rgba(0, 191, 255, 0.1);
+}
+
+.id-value {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--text-white);
+    letter-spacing: 1px;
+    font-family: monospace;
+}
+
+/* Статусы аккаунта */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    width: fit-content;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.status-inactive {
+    background-color: rgba(255, 77, 77, 0.12);
+    color: var(--danger-red);
+    border: 1px solid rgba(255, 77, 77, 0.3);
+}
+.status-inactive .status-dot {
+    background-color: var(--danger-red);
+    box-shadow: 0 0 8px var(--danger-red);
+}
+
+.status-pending {
+    background-color: rgba(255, 193, 7, 0.12);
+    color: var(--warning-yellow);
+    border: 1px solid rgba(255, 193, 7, 0.3);
+}
+.status-pending .status-dot {
+    background-color: var(--warning-yellow);
+    box-shadow: 0 0 8px var(--warning-yellow);
+}
+
+.status-active {
+    background-color: rgba(40, 167, 69, 0.12);
+    color: var(--success-green);
+    border: 1px solid rgba(40, 167, 69, 0.3);
+}
+.status-active .status-dot {
+    background-color: var(--success-green);
+    box-shadow: 0 0 8px var(--success-green);
+}
+
+
+/* ==========================================================================
+   7. НЕДАВНИЕ УВЕДОМЛЕНИЯ
+   ========================================================================== */
+.recent-notifications {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.section-title-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-title-group h2 {
+    margin: 0;
+    font-size: 18px;
+    color: var(--text-white);
+    font-weight: 600;
+}
+
+.view-all-link {
+    color: var(--accent-cyan);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.view-all-link:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+.notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.notif-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: var(--bg-card-inner);
+    border: 1px solid #162444;
+    border-radius: 12px;
+    padding: 14px 18px;
+    transition: border-color 0.2s, transform 0.15s;
+    cursor: pointer;
+}
+
+.notif-item:hover {
+    border-color: var(--border-hover);
+    transform: translateX(3px);
+}
+
+.notif-item.unread {
+    border-left: 3px solid var(--accent-cyan);
+    background-color: rgba(0, 191, 255, 0.04);
+}
+
+.notif-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.msg-icon { background-color: rgba(0, 123, 255, 0.15); color: #38bdf8; }
+.finance-icon { background-color: rgba(40, 167, 69, 0.15); color: var(--success-green); }
+.system-icon { background-color: rgba(139, 92, 246, 0.15); color: #a78bfa; }
+
+.notif-body {
+    flex-grow: 1;
+}
+
+.notif-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4px;
+    gap: 10px;
+}
+
+.notif-sender {
+    font-size: 14px;
+    color: #e2e8f0;
+}
+
+.notif-sender strong {
+    color: var(--text-white);
+}
+
+.notif-time {
+    font-size: 12px;
+    color: var(--text-dark-gray);
+    white-space: nowrap;
+}
+
+.notif-text {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-gray);
+    line-height: 1.4;
+}
+
+.unread-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--accent-cyan);
+    box-shadow: 0 0 8px var(--accent-cyan);
+    flex-shrink: 0;
+}
+
+
+/* ==========================================================================
+   8. БЫСТРАЯ ОТПРАВКА (ПРАВАЯ КОЛОНКА)
+   ========================================================================== */
+.quick-sender-section {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.sender-status-indicator {
+    font-size: 12px;
+    color: var(--success-green);
+    background-color: rgba(40, 167, 69, 0.12);
+    border: 1px solid rgba(40, 167, 69, 0.3);
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.sender-form-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 15px;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input-group.full-width {
+    width: 100%;
+}
+
+.input-group label {
+    font-size: 12px;
+    color: var(--text-gray);
+}
+
+.dark-input, .dark-textarea {
+    background-color: var(--bg-card-inner);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 12px 14px;
+    color: var(--text-white);
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    font-family: inherit;
+}
+
+.dark-input:focus, .dark-textarea:focus {
+    border-color: var(--accent-cyan);
+    box-shadow: 0 0 10px rgba(0, 191, 255, 0.15);
+}
+
+.dark-textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.send-action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--accent-blue);
+    color: var(--text-white);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    width: 100%;
+    justify-content: center;
+}
+
+.send-action-btn:hover {
+    background-color: #0056b3;
+}
+
+.send-action-btn:active {
+    transform: scale(0.98);
+}
+
+
+/* ==========================================================================
+   9. КОМПАКТНЫЙ БЛОК ШИФРОВАНИЯ (ПРАВЫЙ НИЖНИЙ УГОЛ)
+   ========================================================================== */
+.security-banner-compact {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: linear-gradient(90deg, rgba(0, 191, 255, 0.08) 0%, var(--bg-card) 70%);
+    border: 1px solid var(--border-color);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 14px;
+    padding: 14px 16px;
+}
+
+.security-banner-compact .security-icon-box {
+    width: 38px;
+    height: 38px;
+    background-color: rgba(0, 191, 255, 0.12);
+    border: 1px solid rgba(0, 191, 255, 0.25);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.security-banner-compact h3 {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-white);
+}
+
+.security-banner-compact p {
+    margin: 2px 0 0 0;
+    font-size: 11px;
+    color: var(--text-gray);
+}
+
+.encryption-badge {
+    background-color: rgba(40, 167, 69, 0.15);
+    color: var(--success-green);
+    border: 1px solid rgba(40, 167, 69, 0.35);
+    font-family: monospace;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 6px;
+    margin-left: 6px;
+}
+
+.security-details-btn-compact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border-color);
+    color: var(--accent-cyan);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.2s;
+    flex-shrink: 0;
+    margin-left: auto;
+}
+
+.security-details-btn-compact:hover {
+    background-color: rgba(0, 191, 255, 0.15);
+    border-color: var(--accent-cyan);
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Centals ESMSIC</title>
+  <link rel="stylesheet" href="/temp/style/style.css">
+</head>
+<body>
+
+  <div class="conter">
+    <h1>CENTALS ESMSIC</h1>
+     
+    <div id="forgotBlock" class="form-block">
+        <h2>Востоновить Доступ</h2>
+
+        <input type="text" id="recoveryUsername" placeholder="Имя ползвителя" required>
+        <input type="email" id="recoveryEmail" placeholder="Электроный Почта" required>
+        <input type="password" id="securityId" placeholder="Security-ID" required>
+
+        <div class="action-choice">
+            <label>
+                <input type="radio" name="recoveryAction" value="login_only" checked id="radioLoginOnly">
+                Войти без изменение пороля
+            </label>
+            <label>
+                <input type="radio" name="recoveryAction" value="change_pass" id="radioChangePass">
+                Поменять пороль и войти
+            </label>
+        </div>
+
+        <div id="newPasswordContainer" style="display: none;">
+            <input type="password" id="newPassword" placeholder="Ведите новый пороль">
+        </div>
+
+        <button id="recoveryBtn">Продолжить</button>
+
+    </div>
+
+  </div>
+
+  <script src="/temp/javascript/forgot.js"></script>
+</body>
+</html>

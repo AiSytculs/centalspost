@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centals ESMSIC — Главная</title>
+    <link rel="stylesheet" href="/temp/style/index.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Боковое меню -->
+        <aside class="sidebar">
+            <div class="brand">
+                <h2>Centals <span>ESMSIC</span></h2>
+            </div>
+
+            <nav class="sidebar-menu">
+                <a href="index.html" class="menu-item active">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    <span>Главная</span>
+                </a>
+                <a href="inbox.html" class="menu-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 17H2a3 3 0 0 0 3-3V9a7 7 0 0 1 14 0v5a3 3 0 0 0 3 3zm-8.27 4a2 2 0 0 1-3.46 0"/></svg>
+                    <span>Входящие</span>
+                </a>
+                <a href="send.html" class="menu-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                    <span>Отправить сообщение</span>
+                </a>
+
+                <div class="menu-divider"></div>
+
+                <!-- Заглушки -->
+                <button class="menu-item disabled" data-soon="Контакты" disabled>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                    <span>Контакты <small class="badge-soon">Скоро</small></span>
+                </button>
+                <button class="menu-item disabled" data-soon="История отправок" disabled>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v5h5"/><path d="M3.05 13A9 9 0 1 0 6 5.3L3 8"/><path d="M12 7v5l4 2"/></svg>
+                    <span>История отправок <small class="badge-soon">Скоро</small></span>
+                </button>
+                <button class="menu-item disabled" data-soon="Безопасность" disabled>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    <span>Безопасность <small class="badge-soon">Скоро</small></span>
+                </button>
+                <button class="menu-item disabled" data-soon="Настройка" disabled>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                    <span>Настройка <small class="badge-soon">Скоро</small></span>
+                </button>
+
+                <div class="menu-divider"></div>
+
+                <button class="menu-item disabled" data-soon="Помощь" disabled>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
+                    <span>Помощь</span>
+                </button>
+                <button class="menu-item disabled" data-soon="О программе" disabled>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+                    <span>О программе</span>
+                </button>
+            </nav>
+        </aside>
+
+        <!-- Основной контент -->
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <h1 id="welcome-title">Добро пожаловать</h1>
+                    <p class="subtitle">Система защищённых сообщений CIPQR</p>
+                </div>
+                <div class="account-badge-box" id="account-status-badge">
+                    <!-- Заполняется через TypeScript -->
+                </div>
+            </header>
+
+            <!-- Приветственный блок для новых пользователей (чтобы не ждали SMS) -->
+            <section class="onboarding-banner">
+                <div>
+                    <h3>SMS ждать не нужно — платформа уже готова к работе</h3>
+                    <p>Вам начислены тестовые <strong>Coins</strong>. Отправьте первое сообщение по протоколу CIPQR или проверьте входящие.</p>
+                </div>
+                <a href="send.html" class="btn-primary">Написать сообщение</a>
+            </section>
+
+            <!-- Карточки статистики -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-label">Баланс / Счёт</span>
+                    <div class="stat-value" id="balance-display">0 CN</div>
+                    <span class="stat-hint" id="billing-mode-hint">Предоплата в Coins</span>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-label">Суточный расход слов</span>
+                    <div class="stat-value" id="daily-words-display">0 / 75 000</div>
+                    <span class="stat-hint">Штраф за превышение: 15 000 CN</span>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-label">Входящих сообщений</span>
+                    <div class="stat-value" id="inbox-count-display">0</div>
+                    <span class="stat-hint">Проверено по стандарту CIPQR</span>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Подключаем скомпилированный JS из TypeScript -->
+    <script type="module" src="./dist/index.js"></script>
+</body>
+</html>
